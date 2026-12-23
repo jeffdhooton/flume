@@ -128,3 +128,7 @@ A collection of local-first, single-binary dev tools built for AI coding agents.
 ## License
 
 MIT
+
+---
+
+Built by [Jeff Hooton](https://hooton.codes/) · [GitHub](https://github.com/jeffdhooton)
